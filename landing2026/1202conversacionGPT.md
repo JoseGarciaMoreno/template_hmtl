@@ -1,173 +1,201 @@
-# Basic template 2026
-Godot Engine 3.5 video game template: 
+# Cómo compartir una conversación de ChatGPT y citarla en formato APA 2026
 
-https://onehourgamejam.com/
+`
+**Fecha de la conversación:** 2 de diciembre de 2026  
+**Herramienta:** ChatGPT (OpenAI)  
+**Idioma:** Español
 
-Juegos Chatarra Estudio (Video Games):
+---
 
-Versión Jam con 2d: https://github.com/Chatarra-Estudio/basic_template_26/tree/820890bb9a96262615ba7cfade33324731d8ef9d
+## 1. Introducción
 
----------------------------------------------------------------------------------------------------------
+Esta conversación aborda tres cuestiones relacionadas con el uso de ChatGPT:
 
+1. Cómo compartir una conversación con otras personas.
+2. Cómo generar un enlace para publicarla en Internet.
+3. Cómo elaborar una referencia bibliográfica siguiendo las normas APA (7.ª edición).
 
-Mis recomendaciones: Modelos 3D
+Finalmente, se presenta una forma de documentar y publicar esta conversación mediante Markdown y GitHub.
 
-https://free3d.com/es/modelos-3d/lowpoly-cars
+---
 
-https://app.sloyd.ai/collections/7d18  (registro, ¿genera? colección con low poly)
+## 2. Transcripción de la conversación
 
-https://formy3d.com/es (sin registro solo maya y por créditos)
+### Pregunta 1. ¿Cómo puedo compartir esta conversación?
 
-https://supavoxel.com/es (por creditos)
+**Usuario:**
 
-https://www.ai3dgen.com/es/image-to-3d-model-free#free-trial (sin registro solo maya)
+¿Cómo puedo compartir esta conversación?
 
-https://trellis3d.co/online
+**ChatGPT:**
 
-Solo maya?:  https://hy3d.dev/?utm_source=chatgpt.com
+Existen varias formas de compartir una conversación:
 
-Para muchas fotos: https://app.eyescloud3d.com/ 
+1. Copiar y pegar el texto en un correo, WhatsApp, Word, etc.
+2. Realizar capturas de pantalla.
+3. Exportar los datos de ChatGPT desde la configuración de la cuenta.
 
-Modelos pesados y creditos: https://www.hitem3d.ai/home
+También es posible utilizar otras herramientas para guardar la conversación en PDF o Word.
 
-Probando: https://huggingface.co/spaces/ashawkey/LGM
+---
 
----------------------------------------------------------------------------------------------------------
+### Pregunta 2. ¿Puedo compartirla por Internet con un enlace?
 
-Cuidado: cambio de pantalla en el HUD
+**Usuario:**
 
-https://github.com/Chatarra-Estudio/basic_template_26/commit/e10285ba352d18c7778cbe97fb7c40b2e5be92bd
+¿Puedo compartir por Internet con un link?
 
-2D Variante:
+**ChatGPT:**
 
+Sí. ChatGPT dispone de una funcionalidad de enlaces compartidos.
 
-[https://github.com/Chatarra-Estudio/basic_template_26/tree/2f561726addc7b47ed018767a877eaca1e16e3a9](https://github.com/Chatarra-Estudio/basic_template_26/tree/9f0b88142e0a43321873e6f513a90ad065d1c626)
+Para crear uno:
 
+1. Abre la conversación.
+2. Selecciona la opción «Compartir».
+3. Revisa el contenido que deseas compartir.
+4. Selecciona «Crear enlace» o «Copiar enlace».
+5. Envía el enlace a otras personas.
 
----------------------------------------------------------------------------------------------------------
+**Documentación oficial:**
 
-Algunos Modelos:
+https://help.openai.com/es-es/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt
 
+---
 
-https://github.com/Chatarra-Estudio/basic_template_26/tree/2f561726addc7b47ed018767a877eaca1e16e3a9
+### Pregunta 3. ¿Cómo puedo citar esta conversación en APA?
 
-https://github.com/Chatarra-Estudio/Virtual-Joytick-3d/blob/main/modelos/modelos.md
+**Usuario:**
 
-Personajes planos : enanos bombero neo ...
+Imagina que quiero realizar una referencia con formato APA de esta conversación, ¿cómo sería?
 
-https://github.com/Chatarra-Estudio/basic_template_26/tree/a2b5c4c08261ddbe758873b27795f11bf7e79301
+**ChatGPT:**
 
-Vehículos
+En APA (7.ª edición), es importante identificar la herramienta de inteligencia artificial utilizada y proporcionar información suficiente para que otras personas puedan reconocer la fuente.
 
-https://github.com/Chatarra-Estudio/basic_template_26/tree/1320252e4ccd1949324234ab58b0de231756de73
+Cuando existe un enlace compartido de una conversación concreta, se puede utilizar una referencia específica para esa conversación.
 
+**Modelo de referencia para una conversación compartida:**
 
----------------------------------------------------------------------------------------------------------
+OpenAI. (2026, diciembre 2). *Cómo compartir una conversación de ChatGPT y citarla en formato APA* [Generative AI chat]. ChatGPT. URL_DE_LA_CONVERSACION
 
-Por archivar:
+**Cita en el texto:**
 
-Fondos horizontal techos noche 
+- Cita parentética: (OpenAI, 2026).
+- Cita narrativa: OpenAI (2026).
 
-https://github.com/Chatarra-Estudio/basic_template_26/blob/64b29606bcb58200c37cf073d532f1d75752a603/basic/2d-imagen/fondo.jpg
+**Nota:** Sustituir `URL_DE_LA_CONVERSACION` por el enlace compartido real.
 
-Fondos horizontal catacumbas esqueleto
+Si no se dispone de un enlace individual, también puede citarse la herramienta:
 
-https://github.com/Chatarra-Estudio/basic_template_26/blob/6b5d43706300f801fd897c504e6bb694894a91e7/basic/2d-imagen/fondo.jpg
+OpenAI. (2026). *ChatGPT* [Large language model]. https://chatgpt.com/
 
-Fondos para 3D lava
+---
 
-https://github.com/Chatarra-Estudio/basic_template_26/blob/2e8d4edfdbd3616a851d3652ebb355bcafc070a7/basic/2d-imagen/fondo.jpg
+### Pregunta 4. ¿Cómo puedo publicar esta conversación en GitHub?
 
----------------------------------------------------------------------------------------------------------
+**Usuario:**
 
-03-10-2026
+Haz código Markdown con toda la información de esta conversación y dame el código para pegarlo en GitHub y publicarla.
 
-https://github.com/Chatarra-Estudio/basic_template_26/tree/41270d87e206b2271df8c5792972ecf10d52eec3 para coches
+**ChatGPT:**
 
----------------------------------------------------------------------------------------------------------
+La respuesta es este documento Markdown, que permite conservar la conversación en un formato legible y publicarlo mediante un repositorio de GitHub.
 
-Game´s name: https://josegarciamoreno.github.io/Chatarra-Estudio/landing2026/0228-ohgj566/matrix.html
-Game Jam: One Hour Game Jam  567th
+---
 
-Theme: Wizards
+## 3. ¿Qué es Markdown?
 
-Date: March 7th 2026
+Markdown es un lenguaje de marcado ligero que permite estructurar documentos mediante texto sencillo.
 
-Play / Jugar:  Uno 
+Algunos ejemplos:
 
-Proyect production: unas 2 horas.
+| Elemento | Sintaxis |
+|---|---|
+| Título principal | `# Título` |
+| Subtítulo | `## Subtítulo` |
+| Negrita | `**Texto**` |
+| Cursiva | `*Texto*` |
+| Lista | `- Elemento` |
+| Enlace | `[Texto](URL)` |
+| Cita | `> Texto` |
+| Código | `` `código` `` |
 
-Template: Plantilla 2026 básica General 1.3
+Los archivos Markdown utilizan normalmente la extensión `.md`.
 
-AI production:
+---
 
-we start with the car.
+## 4. ¿Cómo publicar este documento en GitHub?
 
-https://josegarciamoreno.github.io/Chatarra-Estudio/landing2026/0117-v0/coche0.html
+1. Acceder a https://github.com/
+2. Iniciar sesión o crear una cuenta.
+3. Seleccionar **New repository**.
+4. Escribir un nombre, por ejemplo: `conversacion-chatgpt-apa`.
+5. Seleccionar la opción **Public**.
+6. Crear el repositorio.
+7. Seleccionar **Add file** y después **Create new file**.
+8. Nombrar el archivo `README.md`.
+9. Pegar el contenido de este documento.
+10. Seleccionar **Commit changes**.
 
-Imagen calabera game over
+El documento aparecerá directamente en la página principal del repositorio.
 
-https://raw.githubusercontent.com/Chatarra-Estudio/basic_template_26/5eb9ed90871d4d30158b478ac71c7953faeeabb8/basic/2d-imagen/game.png
+**Resultado:** obtendrás una dirección pública que podrás compartir con otras personas.
 
-https://chatarra-estudio.github.io/ 
+---
 
-https://josegarciamoreno.github.io/Chatarra-Estudio/landing2026/enano/gibli.html
+## 5. Consideraciones sobre privacidad
 
+Antes de publicar una conversación:
 
----------------------------------------------------------------------------------------------------------
+- Revisar que no contenga información personal o confidencial.
+- Comprobar que no incluya contraseñas, direcciones privadas o datos sensibles.
+- Tener presente que un repositorio público puede ser consultado por cualquier persona.
+- Revisar cuidadosamente el contenido antes de publicarlo.
 
-The template is based on the official Godot demo (link). We start with the vehicle physics.
----------------------------------------------------------------------------------------------------------
-Agradecimientos:
----------------------------------------------------------------------------------------------------------
+Los enlaces compartidos de ChatGPT y los repositorios públicos de GitHub son mecanismos diferentes de publicación.
 
----------------------------------------------------------------------------------------------------------
+---
 
-# Truck Town
-This is a demo implementing different types of trucks of
-varying complexity using vehicle physics.
+## 6. Referencias y documentación
 
-Controls:
+**OpenAI.** (2026). *ChatGPT* [Large language model].  
+https://chatgpt.com/
 
-- <kbd>Up Arrow</kbd>, <kbd>W</kbd>, <kbd>Gamepad Right Trigger</kbd>, <kbd>Gamepad A/Cross</kbd>: Accelerate
-- <kbd>Down Arrow</kbd>, <kbd>S</kbd>, <kbd>Gamepad Left Trigger</kbd>, <kbd>Gamepad B/Circle</kbd> : Brake
-- <kbd>Left Arrow</kbd>, <kbd>Gamepad Left Stick</kbd>: Steer left
-- <kbd>Right Arrow</kbd>, <kbd>Gamepad Left Stick</kbd>: Steer right
-- <kbd>U</kbd>, <kbd>Gamepad Select</kbd>, left-click speedometer: Change speedometer unit (m/s, km/h, mph)
-- <kbd>C</kbd>, <kbd>Gamepad Y/Triangle</kbd>: Change camera (exterior, interior, top-down)
-- <kbd>Escape</kbd>, <kbd>Gamepad D-Pad Up</kbd>: Go back to menu (press again to exit)
+**OpenAI.** (s. f.). *Compartir conversaciones y tareas programadas en ChatGPT*.  
+https://help.openai.com/es-es/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt
 
-Language: GDScript
+**American Psychological Association.** (2025). *Citing generative AI in APA Style: Part 1—Reference formats*.  
+https://apastyle.apa.org/blog/cite-generative-ai-references
 
-Renderer: Forward Plus
+**GitHub.** Documentación oficial.  
+https://docs.github.com/
 
-Check out this demo on the asset library: https://godotengine.org/asset-library/asset/524
+---
 
-## How does it work?
+## 7. Conclusión
 
-The base vehicle uses a
-[`VehicleBody`](https://docs.godotengine.org/en/latest/classes/class_vehiclebody.html)
-node. The trailer truck is tied together using a
-[`ConeJointTwist`](https://docs.godotengine.org/en/latest/classes/class_conetwistjoint.html)
-node, and the tow truck is tried together using a chain made of
-[`RigidBody`](https://docs.godotengine.org/en/latest/classes/class_rigidbody.html)
-nodes which are pinned together using
-[`PinJoint`](https://docs.godotengine.org/en/latest/classes/class_pinjoint.html) nodes.
+Esta conversación muestra cómo una interacción con una herramienta de inteligencia artificial puede documentarse, organizarse y difundirse utilizando formatos abiertos.
 
-## Screenshots
+La combinación de ChatGPT, Markdown y GitHub permite:
 
-<img src="https://raw.githubusercontent.com/godotengine/godot-demo-projects/ad2cdfebd46c1e50dac5b14134fbadbef15076e8/3d/truck_town/screenshots/truck_town.webp" width="700">
+- Conservar conversaciones.
+- Documentar procesos de aprendizaje.
+- Compartir información mediante enlaces públicos.
+- Incorporar referencias bibliográficas.
+- Crear repositorios de conocimiento accesibles en Internet.
 
--------------------------------------------------------------------------------------------------------
+La documentación de las interacciones con inteligencia artificial también contribuye a la transparencia y a la trazabilidad de la información.
 
+---
+
+**Documento elaborado con asistencia de ChatGPT (OpenAI).**
+
+**Fecha:** 2 de diciembre de 2026.
+```
 
 # Blender
 
 https://www.blender.org/ 
 
 ---------------------------------------------------------------------------------------------------------
-
-El germen del proyecto ...
-
-https://chatarra-estudio.github.io/ 
-
